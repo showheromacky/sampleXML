@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <name>Sample MRSS Feed</name>
+        <description>This is a sample MRSS feed with custom tags.</description>
+        <items>
+            <item>
+                <name>product_1</name>
+                <clickout_url>https://example.com/item1</clickout_url>
+                <url>https://petsi.net/images/dogbreed/big/buryat-mongolskiy-volkodav.jpg</url>
+                <price>50000</price>
+                <description>description 1</description>
+            </item>
+            <item>
+                <name>soxntqrsj8kkl5hzryxmqvhkvbt0ysjx</name>
+                <clickout_url>https://example.com/item2</clickout_url>
+                <url>https://lapkins.ru/upload/iblock/1cc/soxntqrsj8kkl5hzryxmqvhkvbt0ysjx.jpg</url>
+                <price>10000</price>
+                <description>description 2</description>
+            </item>
+        </items>
+    </channel>
+</rss>
